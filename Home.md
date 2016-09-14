@@ -1,6 +1,4 @@
 Welcome to the PortalDeEventos wiki!
-
-
 <HTML>
 <HEAD>
 	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=utf-8">
@@ -598,7 +596,7 @@ serviços para eventos.</FONT></P>
 		</OL>
 	</OL>
 </OL>
-<P CLASS="western" ALIGN=CENTER><FONT COLOR="#000000"><IMG SRC="i_6883dc4dd9860477_html_c5d9e4c8.png" NAME="Imagem 4" ALIGN=BOTTOM WIDTH=368 HEIGHT=324 BORDER=0></FONT></P>
+<P CLASS="western" ALIGN=CENTER><FONT COLOR="#000000"><IMG SRC="http://pt-br.tinypic.com/r/53qouc/9" NAME="Imagem 4" ALIGN=BOTTOM WIDTH=368 HEIGHT=324 BORDER=0></FONT></P>
 <P CLASS="western"><FONT COLOR="#000000">O ambiente organizacional
 divide-se em: </FONT>
 </P>
@@ -1196,7 +1194,7 @@ processo de negócio.</SPAN></FONT></FONT></FONT></P>
 </P>
 <P CLASS="western" STYLE="margin-bottom: 0.17in; line-height: 115%"><FONT COLOR="#00000a"><FONT SIZE=4><B>Modelo
 de domínio</B></FONT></FONT></P>
-<P CLASS="western" STYLE="margin-bottom: 0.17in; line-height: 115%"><IMG SRC="i_6883dc4dd9860477_html_bbe26653.jpg" NAME="Imagem 5" ALIGN=BOTTOM WIDTH=601 HEIGHT=529 BORDER=0></P>
+<P CLASS="western" STYLE="margin-bottom: 0.17in; line-height: 115%"><IMG SRC="" NAME="Imagem 5" ALIGN=BOTTOM WIDTH=601 HEIGHT=529 BORDER=0></P>
 <P CLASS="western" STYLE="margin-bottom: 0.17in; line-height: 115%"><BR><BR>
 </P>
 <OL>
