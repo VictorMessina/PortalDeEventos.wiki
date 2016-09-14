@@ -596,7 +596,7 @@ serviços para eventos.</FONT></P>
 		</OL>
 	</OL>
 </OL>
-<P CLASS="western" ALIGN=CENTER><FONT COLOR="#000000"><IMG SRC="http://pt-br.tinypic.com/r/53qouc/9" NAME="Imagem 4" ALIGN=BOTTOM WIDTH=368 HEIGHT=324 BORDER=0></FONT></P>
+<P CLASS="western" ALIGN=CENTER><FONT COLOR="#000000"><IMG SRC="" NAME="Imagem 4" ALIGN=BOTTOM WIDTH=368 HEIGHT=324 BORDER=0></FONT></P>
 <P CLASS="western"><FONT COLOR="#000000">O ambiente organizacional
 divide-se em: </FONT>
 </P>
